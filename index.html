@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saikat Mishra | Business Administration, Operations & Analytics</title>
+    <meta name="description" content="Portfolio of Saikat Mishra - BBA Candidate at Vijaya College, Business Assistant at Govardhan Catering, Certified in Business Analysis, Supply Chain Logistics, and Advanced Excel.">
+    <meta name="keywords" content="Saikat Mishra, BBA, Business Analytics, Supply Chain, Operations Management, Event Management, Vijaya College, Bangalore">
+    <meta name="author" content="Saikat Mishra">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            200: '#99f6e4',
+                            300: '#5eead4',
+                            400: '#2dd4bf',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            800: '#115e59',
+                            900: '#134e4a',
+                        },
+                        accent: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        heading: ['"Outfit"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 min-h-screen flex flex-col selection:bg-teal-500 selection:text-white">
+
+    <!-- Ambient Glowing Orbs -->
+    <div class="fixed top-0 left-1/4 w-96 h-96 radial-glow-emerald pointer-events-none -z-10 blur-3xl opacity-60"></div>
+    <div class="fixed top-1/3 right-10 w-96 h-96 radial-glow-cyan pointer-events-none -z-10 blur-3xl opacity-50"></div>
+    <div class="fixed bottom-10 left-10 w-80 h-80 radial-glow-amber pointer-events-none -z-10 blur-3xl opacity-40"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/80 dark:border-slate-800/80 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Logo & Monogram -->
+                <a href="#hero" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-teal-600 to-emerald-400 text-white flex items-center justify-center font-bold text-lg shadow-md shadow-teal-500/20 group-hover:scale-105 transition-transform">
+                        SM
+                    </div>
+                    <div>
+                        <span class="text-base sm:text-lg font-bold font-heading tracking-tight text-slate-900 dark:text-white block leading-tight">Saikat Mishra</span>
+                        <span class="text-xs text-teal-600 dark:text-teal-400 font-medium">BBA • Operations & Analytics</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-1 lg:space-x-2 text-sm font-medium">
+                    <a href="#about" class="px-3 py-2 rounded-lg text-slate-600 hover:text-teal-600 dark:text-slate-300 dark:hover:text-teal-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">About</a>
+                    <a href="#experience" class="px-3 py-2 rounded-lg text-slate-600 hover:text-teal-600 dark:text-slate-300 dark:hover:text-teal-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Experience</a>
+                    <a href="#certifications" class="px-3 py-2 rounded-lg text-slate-600 hover:text-teal-600 dark:text-slate-300 dark:hover:text-teal-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Certifications</a>
+                    <a href="#academics" class="px-3 py-2 rounded-lg text-slate-600 hover:text-teal-600 dark:text-slate-300 dark:hover:text-teal-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Academics</a>
+                    <a href="#skills" class="px-3 py-2 rounded-lg text-slate-600 hover:text-teal-600 dark:text-slate-300 dark:hover:text-teal-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Competencies</a>
+                    <a href="#leadership" class="px-3 py-2 rounded-lg text-slate-600 hover:text-teal-600 dark:text-slate-300 dark:hover:text-teal-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Leadership</a>
+                </nav>
+
+                <!-- Actions: Resume, Theme Toggle, Contact -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <!-- Download CV button -->
+                    <a href="assets/docs/saikat-mishra-cv.pdf" target="_blank" download="Saikat_Mishra_Europass_CV.pdf" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-teal-500 hover:text-teal-600 dark:hover:text-teal-400 transition-colors shadow-sm">
+                        <i data-lucide="file-text" class="w-4 h-4 text-teal-500"></i>
+                        <span>CV (Europass)</span>
+                    </a>
+
+                    <!-- Theme Toggle -->
+                    <button id="theme-toggle" aria-label="Toggle Dark Mode" class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition-colors border border-transparent hover:border-slate-200 dark:hover:border-slate-700">
+                        <i id="theme-icon" data-lucide="moon" class="w-5 h-5"></i>
+                    </button>
+
+                    <!-- Contact CTA -->
+                    <a href="#contact" class="inline-flex items-center gap-1 px-4 py-2 rounded-lg bg-teal-600 hover:bg-teal-700 active:scale-95 text-white text-xs sm:text-sm font-semibold shadow-md shadow-teal-600/20 transition-all">
+                        <span>Get in Touch</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                    </a>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 px-4 pt-3 pb-5 space-y-2 text-sm shadow-xl">
+            <a href="#about" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">About Profile</a>
+            <a href="#experience" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Work Experience</a>
+            <a href="#certifications" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Verified Certifications</a>
+            <a href="#academics" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Education & Coursework</a>
+            <a href="#skills" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Competencies & Languages</a>
+            <a href="#leadership" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Leadership & Honours</a>
+            <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg font-semibold text-teal-600 dark:text-teal-400 hover:bg-teal-50 dark:hover:bg-teal-950/40">Contact Saikat</a>
+            <div class="pt-2 border-t border-slate-200 dark:border-slate-800">
+                <a href="assets/docs/saikat-mishra-cv.pdf" target="_blank" class="w-full flex items-center justify-center gap-2 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 font-semibold text-xs">
+                    <i data-lucide="download" class="w-4 h-4"></i> Download Europass CV
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow">
+
+        <!-- HERO SECTION -->
+        <section id="hero" class="relative pt-12 pb-20 sm:pt-20 sm:pb-28 overflow-hidden bg-grid-pattern">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Left Hero Content (7 Cols) -->
+                    <div class="lg:col-span-7 space-y-6">
+                        
+                        <!-- Status Badge -->
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-500/10 border border-teal-500/30 text-teal-700 dark:text-teal-300 text-xs sm:text-sm font-semibold animate-pulse-subtle">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block animate-ping"></span>
+                            <span>BBA Student • Operations & Business Analyst</span>
+                        </div>
+
+                        <!-- Main Headline -->
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold font-heading tracking-tight text-slate-900 dark:text-white leading-[1.12]">
+                            Bridging Real-World <span class="bg-gradient-to-r from-teal-600 via-emerald-500 to-cyan-500 bg-clip-text text-transparent">Operations</span> with Data-Driven Business Strategy.
+                        </h1>
+
+                        <!-- Narrative Pitch -->
+                        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
+                            Hello, I'm <strong class="text-slate-900 dark:text-white font-semibold">Saikat Mishra</strong>. A Bachelor of Business Administration scholar at Vijaya College, Bangalore, pairing <strong>4+ years of hands-on family catering enterprise operations</strong> with university-accredited training in <strong>Supply Chain Logistics (Rutgers)</strong>, <strong>Business Analysis (Coursera)</strong>, and <strong>Advanced Financial Spreadsheets</strong>.
+                        </p>
+
+                        <!-- Action Buttons -->
+                        <div class="flex flex-wrap items-center gap-3 pt-2">
+                            <a href="#experience" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-sm shadow-lg shadow-teal-600/25 transition-all hover:translate-y-[-2px]">
+                                <i data-lucide="briefcase" class="w-4 h-4"></i>
+                                <span>Explore Experience</span>
+                            </a>
+                            <a href="#certifications" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:border-teal-500 font-semibold text-sm transition-all hover:translate-y-[-2px] shadow-sm">
+                                <i data-lucide="award" class="w-4 h-4 text-teal-500"></i>
+                                <span>Verified Credentials</span>
+                            </a>
+                            <a href="assets/docs/saikat-mishra-cv.pdf" target="_blank" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/80 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 text-sm font-semibold transition-all">
+                                <i data-lucide="download" class="w-4 h-4"></i>
+                                <span>PDF CV</span>
+                            </a>
+                        </div>
+
+                        <!-- Social Quick Links & Location -->
+                        <div class="pt-4 flex flex-wrap items-center gap-6 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+                            <span class="inline-flex items-center gap-1.5">
+                                <i data-lucide="map-pin" class="w-4 h-4 text-teal-500"></i>
+                                Bangalore, Karnataka, India
+                            </span>
+                            <a href="mailto:saikatmishra9900@gmail.com" class="inline-flex items-center gap-1.5 hover:text-teal-600 dark:hover:text-teal-400 transition-colors">
+                                <i data-lucide="mail" class="w-4 h-4 text-teal-500"></i>
+                                saikatmishra9900@gmail.com
+                            </a>
+                            <a href="https://wa.me/917406979016" target="_blank" class="inline-flex items-center gap-1.5 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors font-medium">
+                                <i data-lucide="message-circle" class="w-4 h-4 text-emerald-500"></i>
+                                (+91) 7406979016
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Hero Visual Card (5 Cols) -->
+                    <div class="lg:col-span-5">
+                        <div class="relative">
+                            <!-- Background decorative glow layer -->
+                            <div class="absolute -inset-1 rounded-3xl bg-gradient-to-r from-teal-500 via-emerald-500 to-cyan-500 opacity-25 blur-xl group-hover:opacity-40 transition duration-1000"></div>
+                            
+                            <!-- Profile Hero Showcase Box -->
+                            <div class="relative glass-panel rounded-2xl p-6 sm:p-8 space-y-6 shadow-2xl">
+                                
+                                <div class="flex items-center justify-between pb-4 border-b border-slate-200 dark:border-slate-800">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-teal-500 to-emerald-700 text-white flex items-center justify-center font-bold text-xl shadow-lg shadow-teal-500/30">
+                                            SM
+                                        </div>
+                                        <div>
+                                            <h3 class="font-bold text-base text-slate-900 dark:text-white">Saikat Mishra</h3>
+                                            <p class="text-xs text-slate-500 dark:text-slate-400">BBA (2023–Current) • Vijaya College</p>
+                                        </div>
+                                    </div>
+                                    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300 text-xs font-semibold">
+                                        <i data-lucide="check-check" class="w-3.5 h-3.5"></i> Verified
+                                    </span>
+                                </div>
+
+                                <!-- Key Highlights Matrix -->
+                                <div class="grid grid-cols-2 gap-3">
+                                    <div class="p-3 rounded-xl bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">Operational Experience</p>
+                                        <p class="text-xl font-extrabold text-teal-600 dark:text-teal-400 mt-0.5 font-heading">4+ Years</p>
+                                        <p class="text-[11px] text-slate-600 dark:text-slate-400">Govardhan Catering</p>
+                                    </div>
+                                    <div class="p-3 rounded-xl bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">Event Coordination</p>
+                                        <p class="text-xl font-extrabold text-teal-600 dark:text-teal-400 mt-0.5 font-heading">500+ Peers</p>
+                                        <p class="text-[11px] text-slate-600 dark:text-slate-400">2 Major College Fests</p>
+                                    </div>
+                                    <div class="p-3 rounded-xl bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">Certifications</p>
+                                        <p class="text-xl font-extrabold text-teal-600 dark:text-teal-400 mt-0.5 font-heading">3 Verified</p>
+                                        <p class="text-[11px] text-slate-600 dark:text-slate-400">Coursera, Rutgers, Udemy</p>
+                                    </div>
+                                    <div class="p-3 rounded-xl bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+                                        <p class="text-xs text-slate-500 dark:text-slate-400">Award</p>
+                                        <p class="text-xl font-extrabold text-amber-500 dark:text-amber-400 mt-0.5 font-heading">Best Leader</p>
+                                        <p class="text-[11px] text-slate-600 dark:text-slate-400">Management Fest 2025</p>
+                                    </div>
+                                </div>
+
+                                <!-- Focus Domain Pills -->
+                                <div>
+                                    <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-2 uppercase tracking-wider">Domain Strengths</p>
+                                    <div class="flex flex-wrap gap-1.5">
+                                        <span class="px-2.5 py-1 text-xs rounded-lg bg-teal-50 dark:bg-teal-950/40 text-teal-700 dark:text-teal-300 font-medium border border-teal-200 dark:border-teal-800/40">Supply Chain Logistics</span>
+                                        <span class="px-2.5 py-1 text-xs rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 font-medium border border-emerald-200 dark:border-emerald-800/40">Business Analytics</span>
+                                        <span class="px-2.5 py-1 text-xs rounded-lg bg-cyan-50 dark:bg-cyan-950/40 text-cyan-700 dark:text-cyan-300 font-medium border border-cyan-200 dark:border-cyan-800/40">Procurement & Inventory</span>
+                                        <span class="px-2.5 py-1 text-xs rounded-lg bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 font-medium border border-indigo-200 dark:border-indigo-800/40">Advanced Excel (22.5h)</span>
+                                        <span class="px-2.5 py-1 text-xs rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 font-medium border border-amber-200 dark:border-amber-800/40">Event Operations</span>
+                                    </div>
+                                </div>
+
+                                <!-- Direct Action footer -->
+                                <div class="pt-2 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 border-t border-slate-200/60 dark:border-slate-800">
+                                    <span class="flex items-center gap-1">
+                                        <i data-lucide="globe" class="w-3.5 h-3.5 text-teal-500"></i> Multilingual (4 Languages)
+                                    </span>
+                                    <a href="#certifications" class="text-teal-600 dark:text-teal-400 font-semibold hover:underline inline-flex items-center gap-0.5">
+                                        Verify credentials <i data-lucide="chevron-right" class="w-3 h-3"></i>
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT & PROFESSIONAL SUMMARY SECTION -->
+        <section id="about" class="py-16 sm:py-24 border-t border-slate-200 dark:border-slate-800/80 bg-white/50 dark:bg-slate-900/40">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="max-w-3xl mx-auto text-center space-y-3 mb-14">
+                    <span class="px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300">
+                        Executive Bio & Vision
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-slate-900 dark:text-white">
+                        About Saikat Mishra
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed">
+                        A synthesis of academic commerce discipline, grassroots business problem solving, and athletic resilience.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Bio narrative card -->
+                    <div class="md:col-span-2 glass-panel rounded-2xl p-6 sm:p-8 space-y-5">
+                        <h3 class="text-xl font-bold font-heading text-slate-900 dark:text-white flex items-center gap-2">
+                            <i data-lucide="compass" class="w-5 h-5 text-teal-500"></i>
+                            Professional Mindset & Drive
+                        </h3>
+                        <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
+                            As a dedicated <strong>Bachelor of Business Administration (BBA)</strong> student at Vijaya College, Bangalore, I am passionate about applying core business principles to real-world operational challenges and international markets. Through rigorous academic projects and immersive market exposure, I have built an agile understanding of business analytics, supplier management, and workflow optimization.
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
+                            Over the last 4+ years, contributing directly to my family's venture—<strong>Govardhan Catering</strong>—has provided me with an invaluable hands-on laboratory: negotiating with vendors, maintaining precision inventory under tight deadlines, supervising financial records, and ensuring client delight across fast-paced catering operations.
+                        </p>
+                        <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
+                            I thrive in dynamic, multicultural environments and continuously seek opportunities to convert analytical insights into measurable operational efficiencies, cost reductions, and service quality.
+                        </p>
+
+                        <!-- Key Pillars Grid -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-slate-200 dark:border-slate-800">
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-300 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="layers" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-slate-900 dark:text-white">Operational Fluency</h4>
+                                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Procurement, inventory tracking, vendor bargaining, and daily workflow oversight.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-cyan-100 dark:bg-cyan-900/40 text-cyan-600 dark:text-cyan-300 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="line-chart" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-slate-900 dark:text-white">Quantitative & Analytical</h4>
+                                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Advanced Excel (VLOOKUP, Pivot, Models), business statistics, and process mapping.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-300 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="users" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-slate-900 dark:text-white">On-Ground Leadership</h4>
+                                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Spearheaded 500+ participant intercollegiate events and college fest core management.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-lg bg-amber-100 dark:bg-amber-900/40 text-amber-600 dark:text-amber-300 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-slate-900 dark:text-white">Civic & Community Spirit</h4>
+                                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Active NSS representative for community welfare, health camps, and social awareness.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Side Snapshot Card -->
+                    <div class="space-y-6">
+                        <div class="glass-panel rounded-2xl p-6 space-y-4">
+                            <h3 class="text-base font-bold font-heading text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800">
+                                Profile Quick Facts
+                            </h3>
+                            <ul class="space-y-3 text-xs sm:text-sm">
+                                <li class="flex items-center justify-between">
+                                    <span class="text-slate-500 dark:text-slate-400">Date of Birth:</span>
+                                    <span class="font-medium text-slate-800 dark:text-slate-200">21 / 10 / 2004</span>
+                                </li>
+                                <li class="flex items-center justify-between">
+                                    <span class="text-slate-500 dark:text-slate-400">Nationality:</span>
+                                    <span class="font-medium text-slate-800 dark:text-slate-200">Indian</span>
+                                </li>
+                                <li class="flex items-center justify-between">
+                                    <span class="text-slate-500 dark:text-slate-400">Current Base:</span>
+                                    <span class="font-medium text-slate-800 dark:text-slate-200">Bangalore, India</span>
+                                </li>
+                                <li class="flex items-center justify-between">
+                                    <span class="text-slate-500 dark:text-slate-400">Degree:</span>
+                                    <span class="font-medium text-teal-600 dark:text-teal-400">BBA (In Progress)</span>
+                                </li>
+                                <li class="flex items-center justify-between">
+                                    <span class="text-slate-500 dark:text-slate-400">Institution:</span>
+                                    <span class="font-medium text-slate-800 dark:text-slate-200">Vijaya College</span>
+                                </li>
+                                <li class="flex items-center justify-between">
+                                    <span class="text-slate-500 dark:text-slate-400">Work Exp:</span>
+                                    <span class="font-medium text-slate-800 dark:text-slate-200">Family Business (2020+)</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Outdoor & Athletic Character Box -->
+                        <div class="glass-panel rounded-2xl p-6 space-y-3 bg-gradient-to-br from-amber-500/5 to-teal-500/5 border-amber-500/20">
+                            <div class="flex items-center gap-2 text-amber-600 dark:text-amber-400 font-semibold text-sm">
+                                <i data-lucide="mountain" class="w-4 h-4"></i>
+                                <span>High-Altitude Drive & Resilience</span>
+                            </div>
+                            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                                Former Sports Captain & State-Level athlete. Passionate motorcycle explorer and Himalayan trekking enthusiast with the goal to summit high-altitude Himalayan peaks. The same grit applies directly to complex business environments.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- WORK EXPERIENCE & PRACTICAL ROLES SECTION -->
+        <section id="experience" class="py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="max-w-3xl mx-auto text-center space-y-3 mb-14">
+                    <span class="px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300">
+                        Track Record
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-slate-900 dark:text-white">
+                        Practical Business & Work Experience
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-base">
+                        Real-world accountability in operations, logistics, vendor relations, and large-scale event orchestration.
+                    </p>
+                </div>
+
+                <div class="relative border-l-2 border-slate-200 dark:border-slate-800 ml-4 sm:ml-8 pl-6 sm:pl-10 space-y-12">
+                    
+                    <!-- Role 1: Govardhan Catering -->
+                    <div class="relative group">
+                        <!-- Timeline Bullet -->
+                        <div class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-teal-600 text-white flex items-center justify-center ring-4 ring-white dark:ring-slate-950 shadow-md">
+                            <i data-lucide="store" class="w-3.5 h-3.5"></i>
+                        </div>
+
+                        <div class="glass-panel rounded-2xl p-6 sm:p-8 card-hover-effect space-y-4">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-4">
+                                <div>
+                                    <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-teal-600 dark:text-teal-400">
+                                        <span>Bangalore, India</span>
+                                        <span>•</span>
+                                        <span class="px-2 py-0.5 rounded bg-teal-100 dark:bg-teal-900/40 text-teal-800 dark:text-teal-300">Active Role</span>
+                                    </div>
+                                    <h3 class="text-xl sm:text-2xl font-bold font-heading text-slate-900 dark:text-white mt-1">
+                                        Business Assistant & Family Business Contributor
+                                    </h3>
+                                    <p class="text-sm font-medium text-slate-600 dark:text-slate-300">Govardhan Catering</p>
+                                </div>
+                                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold shrink-0 self-start sm:self-auto">
+                                    01/2020 – Current (4+ Years)
+                                </span>
+                            </div>
+
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Key operational contributor in a high-turnover catering establishment, playing an integral role in cross-functional business execution from supplier negotiations to order fulfillment and customer retention.
+                            </p>
+
+                            <!-- Key Contributions bulleted -->
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2">
+                                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200/60 dark:border-slate-700/60 text-xs sm:text-sm">
+                                    <i data-lucide="check-circle" class="w-4 h-4 text-teal-500 shrink-0 mt-0.5"></i>
+                                    <span><strong>Procurement & Inventory:</strong> Coordinated raw material purchasing, managed perishable inventory levels, and eliminated stock-outs during peak service.</span>
+                                </div>
+                                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200/60 dark:border-slate-700/60 text-xs sm:text-sm">
+                                    <i data-lucide="check-circle" class="w-4 h-4 text-teal-500 shrink-0 mt-0.5"></i>
+                                    <span><strong>Supplier Evaluation & Pricing:</strong> Assisted strategic decision-making in selecting raw material suppliers, optimizing cost structures and delivery lead times.</span>
+                                </div>
+                                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200/60 dark:border-slate-700/60 text-xs sm:text-sm">
+                                    <i data-lucide="check-circle" class="w-4 h-4 text-teal-500 shrink-0 mt-0.5"></i>
+                                    <span><strong>Customer Relations & Sales:</strong> Interacted directly with institutional and retail clients, ensuring bespoke catering satisfaction and retaining high-value repeat accounts.</span>
+                                </div>
+                                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200/60 dark:border-slate-700/60 text-xs sm:text-sm">
+                                    <i data-lucide="check-circle" class="w-4 h-4 text-teal-500 shrink-0 mt-0.5"></i>
+                                    <span><strong>Financial Bookkeeping:</strong> Recorded daily transactions, monitored operational expenditures, processed orders, and assisted local promotional campaigns.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Role 2: Core Committee Member - Sports and Event Management -->
+                    <div class="relative group">
+                        <div class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-cyan-600 text-white flex items-center justify-center ring-4 ring-white dark:ring-slate-950 shadow-md">
+                            <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                        </div>
+
+                        <div class="glass-panel rounded-2xl p-6 sm:p-8 card-hover-effect space-y-4">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-4">
+                                <div>
+                                    <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-cyan-600 dark:text-cyan-400">
+                                        <span>Vijaya College • Bangalore</span>
+                                        <span>•</span>
+                                        <span class="px-2 py-0.5 rounded bg-cyan-100 dark:bg-cyan-900/40 text-cyan-800 dark:text-cyan-300">Leadership Award</span>
+                                    </div>
+                                    <h3 class="text-xl sm:text-2xl font-bold font-heading text-slate-900 dark:text-white mt-1">
+                                        Core Committee Member – Sports & Event Management
+                                    </h3>
+                                    <p class="text-sm font-medium text-slate-600 dark:text-slate-300">College Event Management Team</p>
+                                </div>
+                                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold shrink-0 self-start sm:self-auto">
+                                    09/2025 – Current
+                                </span>
+                            </div>
+
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Key executive on the college festival and sports management steering committee, responsible for budgeting, staging, vendor logistics, participant registrations, and security management.
+                            </p>
+
+                            <!-- Highlights -->
+                            <div class="p-4 rounded-xl bg-cyan-50/60 dark:bg-cyan-950/30 border border-cyan-200 dark:border-cyan-800/40 text-xs sm:text-sm space-y-2">
+                                <div class="flex items-center gap-2 font-bold text-cyan-900 dark:text-cyan-200">
+                                    <i data-lucide="sparkles" class="w-4 h-4 text-cyan-500"></i>
+                                    <span>Awarded "Best Management Core Committee Member" (16/09/2025)</span>
+                                </div>
+                                <p class="text-slate-600 dark:text-slate-400">
+                                    Successfully planned and executed <strong>2 major campus mega-events hosting over 500+ participants</strong>, coordinating smooth on-ground logistics, live registration pipelines, hospitality, and event scheduling without delays.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Role 3: NSS Community Leadership -->
+                    <div class="relative group">
+                        <div class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center ring-4 ring-white dark:ring-slate-950 shadow-md">
+                            <i data-lucide="heart" class="w-3.5 h-3.5"></i>
+                        </div>
+
+                        <div class="glass-panel rounded-2xl p-6 sm:p-8 card-hover-effect space-y-4">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-4">
+                                <div>
+                                    <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
+                                        <span>Vijaya College • Civic Responsibility</span>
+                                    </div>
+                                    <h3 class="text-xl sm:text-2xl font-bold font-heading text-slate-900 dark:text-white mt-1">
+                                        NSS Member (National Service Scheme)
+                                    </h3>
+                                    <p class="text-sm font-medium text-slate-600 dark:text-slate-300">Social & Outreach Development</p>
+                                </div>
+                                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold shrink-0 self-start sm:self-auto">
+                                    11/2024 – Current
+                                </span>
+                            </div>
+
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Active leader in civic engagement initiatives across Bengaluru. Spearheaded community cleanliness drives (Swachh Bharat campaigns), voluntary blood donation camps, environmental sustainability rallies, and public health awareness drives in collaboration with civic authorities.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Role 4: Sports Captain & State-Level Athletic Rep -->
+                    <div class="relative group">
+                        <div class="absolute -left-[31px] sm:-left-[47px] top-1.5 w-6 h-6 rounded-full bg-amber-500 text-white flex items-center justify-center ring-4 ring-white dark:ring-slate-950 shadow-md">
+                            <i data-lucide="shield" class="w-3.5 h-3.5"></i>
+                        </div>
+
+                        <div class="glass-panel rounded-2xl p-6 sm:p-8 card-hover-effect space-y-4">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-800 pb-4">
+                                <div>
+                                    <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">
+                                        <span>BGS Institution</span>
+                                    </div>
+                                    <h3 class="text-xl sm:text-2xl font-bold font-heading text-slate-900 dark:text-white mt-1">
+                                        Sports Captain & State-Level Sports Representative
+                                    </h3>
+                                    <p class="text-sm font-medium text-slate-600 dark:text-slate-300">Athletic Leadership & Inter-School Tournaments</p>
+                                </div>
+                                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold shrink-0 self-start sm:self-auto">
+                                    2019
+                                </span>
+                            </div>
+
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Represented school at district and state-level sports competitions. Commanded the student athletic body as <strong>Sports Captain</strong>, instilling physical fitness, peer camaraderie, and rigorous time discipline. Also earned recognition for creative drawing and sketching.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- VERIFIED PROFESSIONAL CERTIFICATIONS SECTION -->
+        <section id="certifications" class="py-16 sm:py-24 border-t border-slate-200 dark:border-slate-800/80 bg-slate-100/50 dark:bg-slate-900/50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="max-w-3xl mx-auto text-center space-y-3 mb-14">
+                    <span class="px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300">
+                        Documented Credentials
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-slate-900 dark:text-white">
+                        Verified Certifications & Licenses
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-base">
+                        Specialized competencies certified by premier global academic and industry platforms.
+                    </p>
+                </div>
+
+                <!-- 3 Certificates Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Cert 1: Coursera Business Analysis -->
+                    <div class="glass-panel rounded-2xl p-6 sm:p-7 flex flex-col justify-between card-hover-effect relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-teal-500/10 rounded-bl-full pointer-events-none group-hover:scale-125 transition-transform"></div>
+
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="px-2.5 py-1 rounded-md text-xs font-bold bg-blue-100 text-blue-800 dark:bg-blue-950/60 dark:text-blue-300 inline-flex items-center gap-1">
+                                    <i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Coursera Project
+                                </span>
+                                <span class="text-xs text-slate-400">Sep 26, 2026</span>
+                            </div>
+
+                            <div>
+                                <h3 class="text-xl font-bold font-heading text-slate-900 dark:text-white group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">
+                                    Business Analysis & Process Management
+                                </h3>
+                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                                    Authorized by Coursera • Instructor Mahi Ismail (Researcher & Assistant Lecturer)
+                                </p>
+                            </div>
+
+                            <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Practical project certification on identifying operational bottlenecks, drafting workflow maps, defining business requirements, and restructuring processes for enterprise efficiency.
+                            </p>
+
+                            <!-- Tags -->
+                            <div class="flex flex-wrap gap-1.5 pt-2">
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Process Mapping</span>
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Business Analytics</span>
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Gap Analysis</span>
+                            </div>
+                        </div>
+
+                        <!-- Card Action Buttons -->
+                        <div class="pt-6 border-t border-slate-200 dark:border-slate-800 mt-6 flex items-center justify-between gap-2">
+                            <button onclick="openCertModal('business-analysis')" class="inline-flex items-center gap-1 text-xs font-bold text-teal-600 dark:text-teal-400 hover:underline">
+                                <i data-lucide="eye" class="w-3.5 h-3.5"></i> Details & PDF
+                            </button>
+                            <a href="https://coursera.org/verify/U62C0FSMCMNT" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1.5 rounded-lg bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/40 dark:hover:bg-teal-900/40 text-teal-700 dark:text-teal-300 transition-colors">
+                                <span>Verify Online</span>
+                                <i data-lucide="external-link" class="w-3 h-3"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2: Rutgers Supply Chain Logistics -->
+                    <div class="glass-panel rounded-2xl p-6 sm:p-7 flex flex-col justify-between card-hover-effect relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-red-500/10 rounded-bl-full pointer-events-none group-hover:scale-125 transition-transform"></div>
+
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="px-2.5 py-1 rounded-md text-xs font-bold bg-rose-100 text-rose-800 dark:bg-rose-950/60 dark:text-rose-300 inline-flex items-center gap-1">
+                                    <i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Rutgers University
+                                </span>
+                                <span class="text-xs text-slate-400">Apr 14, 2026</span>
+                            </div>
+
+                            <div>
+                                <h3 class="text-xl font-bold font-heading text-slate-900 dark:text-white group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">
+                                    Supply Chain Logistics
+                                </h3>
+                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                                    Rutgers, The State University of New Jersey • Dr. Rudolf Leuschner
+                                </p>
+                            </div>
+
+                            <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                                University course addressing transport networks, inventory models, warehousing operations, multi-modal supply corridors, and lead-time mitigation in corporate logistics.
+                            </p>
+
+                            <!-- Tags -->
+                            <div class="flex flex-wrap gap-1.5 pt-2">
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Supply Chain</span>
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Inventory Control</span>
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Logistics</span>
+                            </div>
+                        </div>
+
+                        <!-- Card Action Buttons -->
+                        <div class="pt-6 border-t border-slate-200 dark:border-slate-800 mt-6 flex items-center justify-between gap-2">
+                            <button onclick="openCertModal('supply-chain')" class="inline-flex items-center gap-1 text-xs font-bold text-teal-600 dark:text-teal-400 hover:underline">
+                                <i data-lucide="eye" class="w-3.5 h-3.5"></i> Details & PDF
+                            </button>
+                            <a href="https://coursera.org/verify/HHWCCHNVR4FE" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1.5 rounded-lg bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/40 dark:hover:bg-teal-900/40 text-teal-700 dark:text-teal-300 transition-colors">
+                                <span>Verify Online</span>
+                                <i data-lucide="external-link" class="w-3 h-3"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3: Udemy Microsoft Excel -->
+                    <div class="glass-panel rounded-2xl p-6 sm:p-7 flex flex-col justify-between card-hover-effect relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-emerald-500/10 rounded-bl-full pointer-events-none group-hover:scale-125 transition-transform"></div>
+
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="px-2.5 py-1 rounded-md text-xs font-bold bg-purple-100 text-purple-800 dark:bg-purple-950/60 dark:text-purple-300 inline-flex items-center gap-1">
+                                    <i data-lucide="check-circle" class="w-3.5 h-3.5"></i> 22.5 Hours Masterclass
+                                </span>
+                                <span class="text-xs text-slate-400">Aug 17, 2026</span>
+                            </div>
+
+                            <div>
+                                <h3 class="text-xl font-bold font-heading text-slate-900 dark:text-white group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">
+                                    Microsoft Excel: Beginner to Advanced
+                                </h3>
+                                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                                    Udemy Certificate • Instructor Kyle Pew (2M+ students taught)
+                                </p>
+                            </div>
+
+                            <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Complete mastery in Microsoft Excel: nested formulas, dynamic Pivot Tables & Charts, data auditing, conditional logic, lookup arrays, and executive dashboard design.
+                            </p>
+
+                            <!-- Tags -->
+                            <div class="flex flex-wrap gap-1.5 pt-2">
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">VLOOKUP / XLOOKUP</span>
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Pivot Tables</span>
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Dashboards</span>
+                            </div>
+                        </div>
+
+                        <!-- Card Action Buttons -->
+                        <div class="pt-6 border-t border-slate-200 dark:border-slate-800 mt-6 flex items-center justify-between gap-2">
+                            <button onclick="openCertModal('excel-advanced')" class="inline-flex items-center gap-1 text-xs font-bold text-teal-600 dark:text-teal-400 hover:underline">
+                                <i data-lucide="eye" class="w-3.5 h-3.5"></i> Details & PDF
+                            </button>
+                            <a href="https://ude.my/UC-f39241e0-713e-4360-affa-efc89e161f3f" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1.5 rounded-lg bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/40 dark:hover:bg-teal-900/40 text-teal-700 dark:text-teal-300 transition-colors">
+                                <span>Verify Online</span>
+                                <i data-lucide="external-link" class="w-3 h-3"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ACADEMIC FOUNDATIONS & COURSEWORK SECTION -->
+        <section id="academics" class="py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="max-w-3xl mx-auto text-center space-y-3 mb-14">
+                    <span class="px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300">
+                        Academic Credentials
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-slate-900 dark:text-white">
+                        Education & Specialized Coursework
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-base">
+                        A structured progression from core commerce fundamentals to contemporary business administration.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    
+                    <!-- BBA College (Main Feature) -->
+                    <div class="lg:col-span-2 glass-panel rounded-2xl p-6 sm:p-8 space-y-6">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-200 dark:border-slate-800">
+                            <div>
+                                <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-teal-100 dark:bg-teal-900/40 text-teal-800 dark:text-teal-300">Undergraduate Degree</span>
+                                <h3 class="text-2xl font-bold font-heading text-slate-900 dark:text-white mt-1">
+                                    Bachelor of Business Administration (BBA)
+                                </h3>
+                                <p class="text-sm text-slate-600 dark:text-slate-400 font-medium">Vijaya College, Bangalore, India</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold shrink-0 self-start sm:self-auto">
+                                01/08/2023 – Current
+                            </span>
+                        </div>
+
+                        <div>
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">
+                                Core Modules & Practical Syllabi Studied
+                            </h4>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm">
+                                <div class="flex items-center gap-2 p-2 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                                    <i data-lucide="check" class="w-4 h-4 text-teal-500 shrink-0"></i>
+                                    <span>Management Innovation</span>
+                                </div>
+                                <div class="flex items-center gap-2 p-2 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                                    <i data-lucide="check" class="w-4 h-4 text-teal-500 shrink-0"></i>
+                                    <span>Business Analytics</span>
+                                </div>
+                                <div class="flex items-center gap-2 p-2 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                                    <i data-lucide="check" class="w-4 h-4 text-teal-500 shrink-0"></i>
+                                    <span>Digital Fluency & Spreadsheets for Business</span>
+                                </div>
+                                <div class="flex items-center gap-2 p-2 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                                    <i data-lucide="check" class="w-4 h-4 text-teal-500 shrink-0"></i>
+                                    <span>Financial Management</span>
+                                </div>
+                                <div class="flex items-center gap-2 p-2 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                                    <i data-lucide="check" class="w-4 h-4 text-teal-500 shrink-0"></i>
+                                    <span>Marketing Management</span>
+                                </div>
+                                <div class="flex items-center gap-2 p-2 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                                    <i data-lucide="check" class="w-4 h-4 text-teal-500 shrink-0"></i>
+                                    <span>Fundamentals of Accountancy</span>
+                                </div>
+                                <div class="flex items-center gap-2 p-2 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                                    <i data-lucide="check" class="w-4 h-4 text-teal-500 shrink-0"></i>
+                                    <span>Business Statistics</span>
+                                </div>
+                                <div class="flex items-center gap-2 p-2 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                                    <i data-lucide="check" class="w-4 h-4 text-teal-500 shrink-0"></i>
+                                    <span>Organisational Behaviour</span>
+                                </div>
+                                <div class="flex items-center gap-2 p-2 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                                    <i data-lucide="check" class="w-4 h-4 text-teal-500 shrink-0"></i>
+                                    <span>Human Resource Management & Practices</span>
+                                </div>
+                                <div class="flex items-center gap-2 p-2 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+                                    <i data-lucide="check" class="w-4 h-4 text-teal-500 shrink-0"></i>
+                                    <span>Entrepreneurship & Startup Ecosystem</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-teal-50/50 dark:bg-teal-950/20 border border-teal-200/60 dark:border-teal-800/40 text-xs text-slate-600 dark:text-slate-300">
+                            <strong>Field of Study:</strong> Business, Administration, and Law. Focused on integrating quantitative models with entrepreneurial execution and international market analysis.
+                        </div>
+                    </div>
+
+                    <!-- Previous Education Stack -->
+                    <div class="space-y-6">
+                        
+                        <!-- PUC XII Card -->
+                        <div class="glass-panel rounded-2xl p-6 space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="px-2 py-0.5 rounded text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">PUC / Class XII</span>
+                                <span class="text-xs text-slate-400">2021 – 2023</span>
+                            </div>
+                            <h3 class="text-lg font-bold font-heading text-slate-900 dark:text-white">
+                                Higher Secondary Education (Commerce)
+                            </h3>
+                            <p class="text-xs font-medium text-slate-500 dark:text-slate-400">ASC Independent PU College, Bangalore</p>
+                            <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Core focus in Business Studies, Accountancy, Economics, and History. Built analytical foundations in macroeconomic mechanisms, double-entry financial principles, and business structuring.
+                            </p>
+                        </div>
+
+                        <!-- SSLC Card -->
+                        <div class="glass-panel rounded-2xl p-6 space-y-3">
+                            <div class="flex items-center justify-between">
+                                <span class="px-2 py-0.5 rounded text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Secondary / Class X</span>
+                                <span class="text-xs text-slate-400">2011 – 2021</span>
+                            </div>
+                            <h3 class="text-lg font-bold font-heading text-slate-900 dark:text-white">
+                                Secondary School Leaving Certificate (SSLC)
+                            </h3>
+                            <p class="text-xs font-medium text-slate-500 dark:text-slate-400">BGS, Bangalore</p>
+                            <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Completed general secondary education in English, Mathematics, Science, and Social Sciences. Served as Sports Captain and state athletic athlete.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- COMPETENCIES & MULTILINGUAL PROFICIENCY SECTION -->
+        <section id="skills" class="py-16 sm:py-24 border-t border-slate-200 dark:border-slate-800/80 bg-slate-100/40 dark:bg-slate-900/40">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="max-w-3xl mx-auto text-center space-y-3 mb-14">
+                    <span class="px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300">
+                        Capabilities & Skills
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-slate-900 dark:text-white">
+                        Core Competencies Matrix
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-base">
+                        A robust blend of analytical tools, operational logistics, team leadership, and multilinguality.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    
+                    <!-- Skill Group 1: Operations & Logistics -->
+                    <div class="glass-panel rounded-2xl p-6 space-y-4">
+                        <div class="w-10 h-10 rounded-xl bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-300 flex items-center justify-center font-bold">
+                            <i data-lucide="truck" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold font-heading text-slate-900 dark:text-white">Operations & Logistics</h3>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-500"></i> Supply Chain Logistics (Rutgers)</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-500"></i> Procurement & Vendor Selection</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-500"></i> Perishable Inventory Control</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-500"></i> Order Fulfillment Management</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Group 2: Business Analytics & Tools -->
+                    <div class="glass-panel rounded-2xl p-6 space-y-4">
+                        <div class="w-10 h-10 rounded-xl bg-cyan-100 dark:bg-cyan-900/40 text-cyan-600 dark:text-cyan-300 flex items-center justify-center font-bold">
+                            <i data-lucide="table" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold font-heading text-slate-900 dark:text-white">Analytics & Systems</h3>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-500"></i> Advanced Microsoft Excel (22.5h)</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-500"></i> VLOOKUP, INDEX/MATCH, Pivot</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-500"></i> Business Process Mapping</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-500"></i> Financial Record Bookkeeping</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Group 3: Event & People Management -->
+                    <div class="glass-panel rounded-2xl p-6 space-y-4">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-300 flex items-center justify-center font-bold">
+                            <i data-lucide="users-2" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold font-heading text-slate-900 dark:text-white">Leadership & Execution</h3>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500"></i> 500+ Attendee Event Planning</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500"></i> On-Ground Logistics & Staging</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500"></i> Client Relations & Hospitality</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500"></i> NSS Civic Community Outreach</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Group 4: Languages (Official CEFR Framework from Europass) -->
+                    <div class="glass-panel rounded-2xl p-6 space-y-4">
+                        <div class="w-10 h-10 rounded-xl bg-amber-100 dark:bg-amber-900/40 text-amber-600 dark:text-amber-300 flex items-center justify-center font-bold">
+                            <i data-lucide="languages" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold font-heading text-slate-900 dark:text-white">Multilingual Fluency</h3>
+                        <div class="space-y-2.5 text-xs">
+                            <div class="flex items-center justify-between pb-1 border-b border-slate-200 dark:border-slate-800">
+                                <span class="font-bold text-slate-800 dark:text-slate-200">Bengali</span>
+                                <span class="text-teal-600 dark:text-teal-400 font-semibold">Native / Mother Tongue</span>
+                            </div>
+                            <div class="flex items-center justify-between pb-1 border-b border-slate-200 dark:border-slate-800">
+                                <span class="font-bold text-slate-800 dark:text-slate-200">Kannada</span>
+                                <span class="text-teal-600 dark:text-teal-400 font-semibold">Native / Mother Tongue</span>
+                            </div>
+                            <div class="flex items-center justify-between pb-1 border-b border-slate-200 dark:border-slate-800">
+                                <span class="font-bold text-slate-800 dark:text-slate-200">English</span>
+                                <span class="text-slate-600 dark:text-slate-400">C1 Listening • B2 Spoken/Written</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-slate-800 dark:text-slate-200">Hindi</span>
+                                <span class="text-slate-600 dark:text-slate-400">C1 Listening • C2 Spoken Production</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- HONOURS, AWARDS & ADVENTUROUS INTERESTS -->
+        <section id="leadership" class="py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                    
+                    <!-- Awards & Accolades -->
+                    <div class="glass-panel rounded-2xl p-6 sm:p-8 flex flex-col justify-between space-y-6">
+                        <div class="space-y-3">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300">
+                                <i data-lucide="trophy" class="w-3.5 h-3.5"></i>
+                                <span>Honours & Accolades</span>
+                            </div>
+                            <h3 class="text-2xl font-bold font-heading text-slate-900 dark:text-white">
+                                Recognized for Event Management Leadership
+                            </h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Awarded <strong>“Best Management Core Committee Member”</strong> at Vijaya College on September 16, 2025. Honored for exemplary stewardship during the annual College Fest, spearheading cross-functional teams to resolve logistical friction, manage security, coordinate participant flow, and deliver high-impact event experiences.
+                            </p>
+                        </div>
+
+                        <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/20 text-xs text-amber-900 dark:text-amber-300 flex items-start gap-3">
+                            <i data-lucide="medal" class="w-5 h-5 text-amber-500 shrink-0 mt-0.5"></i>
+                            <div>
+                                <span class="font-bold block">Annual College Fest Core Committee Citation:</span>
+                                "Conferred for unwavering dedication, crisis resolution, and flawless operational coordination of intercollegiate competitive fests."
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Adventure & High-Altitude Passions -->
+                    <div class="glass-panel rounded-2xl p-6 sm:p-8 flex flex-col justify-between space-y-6 bg-gradient-to-br from-teal-500/5 to-cyan-500/5 border-teal-500/20">
+                        <div class="space-y-3">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-cyan-100 text-cyan-800 dark:bg-cyan-950/60 dark:text-cyan-300">
+                                <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+                                <span>Hobbies & Personal Pursuits</span>
+                            </div>
+                            <h3 class="text-2xl font-bold font-heading text-slate-900 dark:text-white">
+                                Adventure, High Altitudes & Outdoor Exploration
+                            </h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Beyond the spreadsheet and business operations desk, I am an enthusiastic long-distance motorcycle tourer and trekking expeditioner. Challenging terrains instill resilience, mental focus, and calm decision-making under pressure.
+                            </p>
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                <strong>Future Peak Aspiration:</strong> Undergoing continuous physical and technical endurance preparation with the ambition to climb high-altitude Himalayan summits. Also passionate about creative drawing and sketching.
+                            </p>
+                        </div>
+
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-medium">Himalayan Mountaineering</span>
+                            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-medium">Long-Distance Motorcycling</span>
+                            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-medium">Endurance Trekking</span>
+                            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-medium">Drawing & Sketching</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT & DIRECT CONNECT SECTION -->
+        <section id="contact" class="py-16 sm:py-24 border-t border-slate-200 dark:border-slate-800/80 bg-white/60 dark:bg-slate-900/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="max-w-3xl mx-auto text-center space-y-3 mb-14">
+                    <span class="px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-teal-100 text-teal-800 dark:bg-teal-900/40 dark:text-teal-300">
+                        Initiate Connection
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold font-heading text-slate-900 dark:text-white">
+                        Let's Connect & Collaborate
+                    </h2>
+                    <p class="text-slate-600 dark:text-slate-400 text-base">
+                        Open for internship opportunities, business analytics roles, operations management, or collaborative projects.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    
+                    <!-- Contact Cards (5 Cols) -->
+                    <div class="lg:col-span-5 space-y-4">
+                        
+                        <!-- Email Card -->
+                        <div class="glass-panel rounded-2xl p-5 flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-teal-100 dark:bg-teal-900/40 text-teal-600 dark:text-teal-300 flex items-center justify-center shrink-0">
+                                <i data-lucide="mail" class="w-6 h-6"></i>
+                            </div>
+                            <div class="flex-grow min-w-0">
+                                <span class="text-xs text-slate-400 uppercase font-semibold">Direct Email</span>
+                                <p class="text-sm sm:text-base font-bold text-slate-900 dark:text-white truncate">saikatmishra9900@gmail.com</p>
+                                <div class="mt-2 flex items-center gap-2">
+                                    <a href="mailto:saikatmishra9900@gmail.com" class="text-xs font-semibold text-teal-600 dark:text-teal-400 hover:underline inline-flex items-center gap-1">
+                                        Send Email <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                                    </a>
+                                    <span class="text-slate-300 dark:text-slate-700">|</span>
+                                    <button id="copy-email-btn" onclick="copyToClipboard('saikatmishra9900@gmail.com', 'copy-email-btn')" class="text-xs text-slate-500 hover:text-slate-800 dark:hover:text-white transition-colors">
+                                        Copy
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Phone / WhatsApp Card -->
+                        <div class="glass-panel rounded-2xl p-5 flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-900/40 text-emerald-600 dark:text-emerald-300 flex items-center justify-center shrink-0">
+                                <i data-lucide="phone-call" class="w-6 h-6"></i>
+                            </div>
+                            <div class="flex-grow min-w-0">
+                                <span class="text-xs text-slate-400 uppercase font-semibold">Phone & WhatsApp</span>
+                                <p class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">(+91) 7406979016</p>
+                                <div class="mt-2 flex items-center gap-2">
+                                    <a href="https://wa.me/917406979016" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 hover:underline inline-flex items-center gap-1">
+                                        Open WhatsApp <i data-lucide="external-link" class="w-3 h-3"></i>
+                                    </a>
+                                    <span class="text-slate-300 dark:text-slate-700">|</span>
+                                    <a href="tel:+917406979016" class="text-xs text-slate-500 hover:text-slate-800 dark:hover:text-white transition-colors">
+                                        Call
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Location & Residence Card -->
+                        <div class="glass-panel rounded-2xl p-5 flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-cyan-100 dark:bg-cyan-900/40 text-cyan-600 dark:text-cyan-300 flex items-center justify-center shrink-0">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div class="flex-grow">
+                                <span class="text-xs text-slate-400 uppercase font-semibold">Location Address</span>
+                                <p class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white leading-relaxed">
+                                    Pushpa Giri, #1886, 4th Main Road, Vijayanagar 2nd Stage, RPC Layout, Hampi Nagar, Bangalore 560104, Karnataka, India
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Interactive Contact / Inquire Form (7 Cols) -->
+                    <div class="lg:col-span-7 glass-panel rounded-2xl p-6 sm:p-8 space-y-6">
+                        <div class="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-800">
+                            <div>
+                                <h3 class="text-lg font-bold font-heading text-slate-900 dark:text-white">Send a Direct Inquiry</h3>
+                                <p class="text-xs text-slate-500 dark:text-slate-400">Fill in your request and choose your preferred delivery channel.</p>
+                            </div>
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                        </div>
+
+                        <!-- Success Alert Container -->
+                        <div id="form-success" class="hidden p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/50"></div>
+
+                        <form id="contact-form" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div class="space-y-1.5">
+                                    <label for="sender-name" class="text-xs font-semibold text-slate-700 dark:text-slate-300">Your Full Name</label>
+                                    <input type="text" id="sender-name" required placeholder="e.g. Alex Sharma" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white/70 dark:bg-slate-800/70 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-teal-500">
+                                </div>
+                                <div class="space-y-1.5">
+                                    <label for="sender-email" class="text-xs font-semibold text-slate-700 dark:text-slate-300">Your Email Address</label>
+                                    <input type="email" id="sender-email" required placeholder="alex@company.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white/70 dark:bg-slate-800/70 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-teal-500">
+                                </div>
+                            </div>
+
+                            <div class="space-y-1.5">
+                                <label for="sender-subject" class="text-xs font-semibold text-slate-700 dark:text-slate-300">Subject / Purpose</label>
+                                <input type="text" id="sender-subject" required placeholder="Internship Opportunity / Business Inquiries" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white/70 dark:bg-slate-800/70 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-teal-500">
+                            </div>
+
+                            <div class="space-y-1.5">
+                                <label for="sender-message" class="text-xs font-semibold text-slate-700 dark:text-slate-300">Message</label>
+                                <textarea id="sender-message" rows="4" required placeholder="Describe your requirement, role or message here..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white/70 dark:bg-slate-800/70 text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 resize-none"></textarea>
+                            </div>
+
+                            <div class="pt-2 flex items-center justify-between gap-4">
+                                <button type="submit" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-sm shadow-md shadow-teal-600/20 active:scale-95 transition-all">
+                                    <i data-lucide="send" class="w-4 h-4"></i>
+                                    <span>Prepare Message</span>
+                                </button>
+                                <span class="text-xs text-slate-400">Instant dispatch via WhatsApp or Email</span>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-200 dark:border-slate-800/80 bg-white dark:bg-slate-950 py-12 transition-colors">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-lg bg-teal-600 text-white flex items-center justify-center font-bold text-sm">
+                        SM
+                    </div>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">
+                        © 2026 <strong>Saikat Mishra</strong>. All rights reserved. Crafted for excellence in Operations & Business Analytics.
+                    </p>
+                </div>
+
+                <div class="flex items-center gap-4 text-xs text-slate-500 dark:text-slate-400">
+                    <a href="assets/docs/saikat-mishra-cv.pdf" target="_blank" class="hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Europass CV</a>
+                    <span>•</span>
+                    <a href="#hero" class="hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Back to top</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE CERTIFICATE DETAILS MODAL -->
+    <div id="cert-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 hidden">
+        <!-- Backdrop -->
+        <div id="modal-backdrop" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm transition-opacity"></div>
+
+        <!-- Modal Window -->
+        <div class="relative w-full max-w-2xl glass-panel rounded-2xl p-6 sm:p-8 space-y-6 shadow-2xl z-10 max-h-[90vh] overflow-y-auto">
+            
+            <div class="flex items-start justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+                <div>
+                    <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-teal-100 dark:bg-teal-900/40 text-teal-800 dark:text-teal-300">
+                        Verified Credential Inspection
+                    </span>
+                    <h3 id="modal-title" class="text-xl sm:text-2xl font-bold font-heading text-slate-900 dark:text-white mt-1">
+                        Certificate Title
+                    </h3>
+                </div>
+                <button id="modal-close-btn" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Modal Info Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+                    <span class="text-slate-400 block font-semibold">Issuing Organization:</span>
+                    <span id="modal-issuer" class="font-bold text-slate-800 dark:text-slate-200 text-sm mt-0.5 block">-</span>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+                    <span class="text-slate-400 block font-semibold">Lead Instructor / Authority:</span>
+                    <span id="modal-instructor" class="font-bold text-slate-800 dark:text-slate-200 text-sm mt-0.5 block">-</span>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+                    <span class="text-slate-400 block font-semibold">Completion Date:</span>
+                    <span id="modal-date" class="font-bold text-slate-800 dark:text-slate-200 text-sm mt-0.5 block">-</span>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60">
+                    <span class="text-slate-400 block font-semibold">Verification Status:</span>
+                    <span class="font-bold text-emerald-600 dark:text-emerald-400 text-sm mt-0.5 flex items-center gap-1">
+                        <i data-lucide="badge-check" class="w-4 h-4"></i> Authenticated Document
+                    </span>
+                </div>
+            </div>
+
+            <!-- Description -->
+            <div class="space-y-2">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Curriculum & Competencies Demonstrated</h4>
+                <p id="modal-desc" class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+            </div>
+
+            <!-- Skills pills -->
+            <div class="space-y-2">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Associated Skills</h4>
+                <div id="modal-skills" class="flex flex-wrap gap-1.5"></div>
+            </div>
+
+            <!-- Modal Action Buttons -->
+            <div class="pt-4 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-end gap-3">
+                <a id="modal-verify-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-semibold transition-colors">
+                    <span>Verify with Issuer</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+                <a id="modal-pdf-link" href="#" target="_blank" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold shadow-md shadow-teal-600/20 transition-colors">
+                    <i data-lucide="file-down" class="w-3.5 h-3.5"></i>
+                    <span>Open Original PDF</span>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
